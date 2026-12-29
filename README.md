@@ -1,5 +1,7 @@
 # Heuristic Learning Practice
 
+本项目的灵感来自 **Jiayi Weng**。
+
 [下载五份 Python 源码](Five-Python-4427B.zip?raw=true) · [在线阅读](slices/) · [调用示例](#调用示例) · [校验文件](SOURCE.sha256)
 
 ![Heuristic Learning 封面，一只打乱的三阶魔方。五项任务共 4,427 字节。](images/cover.png)
